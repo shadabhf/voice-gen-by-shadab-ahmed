@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Voice & Chat Suite",
+  "description": "A comprehensive suite showcasing Gemini 2.5 capabilities including Live Conversational Audio, Fast Chat, Audio Transcription, and Text-to-Speech with Arabic support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
